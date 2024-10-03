@@ -1,6 +1,6 @@
-* administradores;
-* participantes;
-* organizador do torneio;
-* suporte técnico;
-* público geral;
-* desenvolvedores.
+* Administradores;
+* Participantes;
+* Organizador do torneio;
+* Suporte técnico;
+* Público geral;
+* Desenvolvedores.
