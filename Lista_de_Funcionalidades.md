@@ -14,7 +14,7 @@
 ### Funções
 * Realizar a inscrição no evento e nos torneios.
 * Efetuar pagamentos, se aplicável, e receber confirmação da inscrição.
-* Consultar seus próprios dados de inscrição, incluindo status de pagamento e torneios em que está inscrito.
+* Consultar os seus próprios dados de inscrição, incluindo o estado de pagamento e torneios em que está inscrito.
 * Visualizar resultados dos torneios em tempo real e históricos.
 * Receber notificações sobre atualizações do evento, horários e resultados.
 
@@ -22,7 +22,7 @@
 
 ### Funções
 * Criar e administrar torneios, definir regras e formatos.
-* Gerir inscrições específicas para cada torneio.
+* Gerir inscrições específicas para os torneios.
 * Acompanhar e registrar resultados durante os torneios.
 * Atualizar informações em tempo real sobre resultados e estatísticas dos torneios.
 
@@ -30,7 +30,7 @@
 
 ### Funções
 * Ajudar os utilizadores a resolver problemas técnicos relacionados ao sistema.
-* Fornecer suporte para o sistema de pagamentos e quaisquer erros ou falhas.
+* Fornecer suporte para o sistema de pagamentos e para quaisquer erros ou falhas.
 * Manter a infraestrutura do sistema e realizar atualizações quando necessário.
 
 ## Público Geral
