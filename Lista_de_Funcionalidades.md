@@ -1,4 +1,4 @@
-## Administradores
+## 1. Administradores
 
 ### Funções
 * Gerir inscrições (adicionar, editar ou remover inscrições).
@@ -7,9 +7,8 @@
 * Acompanhar e gerenciar a capacidade total de inscrições.
 * Consultar e exportar relatórios de inscrições e resultados dos torneios.
 * Gerir informações do evento, como horários e informações sobre a LAN Party.
-* Resolver problemas técnicos e dúvidas dos utilizadores.
 
-## Participantes
+## 2. Participantes
 
 ### Funções
 * Realizar a inscrição no evento e nos torneios.
@@ -18,7 +17,7 @@
 * Visualizar resultados dos torneios em tempo real e históricos.
 * Receber notificações sobre atualizações do evento, horários e resultados.
 
-## Organizadores de Torneios
+## 3. Organizadores de Torneios
 
 ### Funções
 * Criar e administrar torneios, definir regras e formatos.
@@ -26,24 +25,16 @@
 * Acompanhar e registrar resultados durante os torneios.
 * Atualizar informações em tempo real sobre resultados e estatísticas dos torneios.
 
-## Suporte Técnico
+## 4. Suporte Técnico
 
 ### Funções
 * Ajudar os utilizadores a resolver problemas técnicos relacionados ao sistema.
 * Fornecer suporte para o sistema de pagamentos e para quaisquer erros ou falhas.
 * Manter a infraestrutura do sistema e realizar atualizações quando necessário.
 
-## Público Geral
+## 5. Público Geral
 
 ### Funções
 * Consultar informações sobre o evento, como datas, horários e torneios.
 * Visualizar os resultados dos torneios, mesmo que não estejam inscritos.
 * Receber atualizações sobre o evento através de newsletters ou redes sociais.
-
-## Desenvolvedores
-
-### Funções
-* Implementar novos recursos e atualizações conforme necessário.
-* Corrigir bugs e melhorar a experiência do utilizador.
-* Garantir a segurança e a integridade dos dados do sistema.
-* Monitorar o desempenho do sistema e resolver quaisquer problemas técnicos.
