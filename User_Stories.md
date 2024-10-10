@@ -23,7 +23,7 @@
 * Registar-me no evento e nos torneios disponíveis, para que possa participar e competir durante a LAN Party.
 * Visualizar e editar as minhas inscrições antes do evento, para que possa corrigir informações ou mudar de torneio.
 ### Sistema de Pagamento:
-* efetuar o pagamento da minha inscrição através de um sistema seguro online, para que minha inscrição seja confirmada no evento.
+* Efetuar o pagamento da minha inscrição através de um sistema seguro online, para que minha inscrição seja confirmada no evento.
 * Receber uma confirmação de pagamento por e-mail, para que tenha a certeza de que a inscrição foi bem-sucedida.
 ### Consulta de Resultados:
 
@@ -32,7 +32,7 @@
 ### Notificações e Atualizações:
 
 * Notificado sobre alterações no horário dos torneios, para que eu esteja sempre informado e possa ajustar a minha agenda.
-##Para Organizadores de Torneios
+## Para Organizadores de Torneios
 ### Gestão de Torneios:
 
 * Criar torneios com regras personalizadas e horários, para que possa configurar competições de acordo com as necessidades específicas de cada jogo.
