@@ -2,6 +2,7 @@
 ### Gestão de Inscrições:
 
 Como administrador, quero visualizar a lista completa de inscritos no evento, para que eu possa acompanhar o status de cada inscrição.
+
 Como administrador, quero editar ou remover inscrições de participantes, para que possa corrigir erros ou atualizar informações conforme necessário.
 ### Gestão de Pagamentos:
 
