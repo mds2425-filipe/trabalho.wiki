@@ -9,4 +9,6 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 
 [Lista de Funcionalidades](Lista_de_Funcionalidades)
 
+[Lista de requisitos dos utilizadores](Requisitos_dos_utilizadores)
+
 [Lista de requisitos do sistema](Requisitos_do_sistema)
